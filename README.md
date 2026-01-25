@@ -1,16 +1,76 @@
-# React + Vite
+E-Commerce Website Myantra Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Overview
+This is a frontend clone of Amyantra, an e-commerce website, built with React.js, Tailwind CSS, and JavaScript.
+The project replicates the look and feel of the original site, including product listing pages, navigation,
+and responsive UI. It’s designed for practice, learning, and portfolio demonstration purposes.
 
-Currently, two official plugins are available:
+Features
+Responsive Design: Works on all screen sizes.
+Navigation Bar: Multi-level menus with hover effects.
+Product Listing: Product cards with hover animations.
+Product Details Page: View individual product information.
+Search Bar: Static/functional search input.
+Dark & Light Mode Support: Optional theme toggling.
+Tailwind CSS Styling: Modern, minimalistic UI components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Technologies Used
+Frontend: React.js, HTML5, CSS3, JavaScript (ES6+)
+Styling: Tailwind CSS
+Routing: React Router (if implemented)
+Optional: Local Storage or Context API for cart (if implemented)
 
-## React Compiler
+Installation
+Clone the repository: git clone [https://github.com/roshniyadav291003-arch/Myantra_project]
+Installation ⚡
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clone the repository:
+git clone https://github.com/roshniyadav291003-arch/Myantra_project.git
+Navigate to the project folder:
+cd Myantra_project
+Install dependencies:
+npm install
+Start the development server:
+npm start
+Open [http://localhost:5174/]
+ in your browser.
 
-## Expanding the ESLint configuration
+File Structures
+📂 amyantra-clone
+├── 📄 package.json            # Project metadata & dependencies      
+├── 📄 vite.config.js          # Vite configuration (if using Vite)
+├── 📂 public
+│   ├── 📄 index.html          # Main HTML file
+│   └── 📂 assets              # Static assets (images, icons, logos)
+├── 📂 src
+│   ├── 📄 main.jsx            # Entry point for React
+│   ├── 📄 App.jsx             # Root component
+│   ├── 📄 index.css           # Global CSS / Tailwind imports
+│   ├── 📂 components          # Reusable UI components
+│   │   ├── Navbar.jsx
+│   │   ├── ProductCard.jsx
+│   │   ├── Footer.jsx
+│   │   └── ...others
+│   ├── 📂 pages               # Page-level components
+│   │   ├── Home.jsx
+│   │   ├── ProductDetails.jsx
+│   │   └── ...others
+│   ├── 📂 context             # React Context or state management (optional)
+│   ├── 📂 hooks               # Custom hooks (optional)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Usage
+Open the project in a browser.
+Navigate through products using the navbar.
+View individual product details.
+Use search bar (if implemented) to find products.
+Responsive layout works on both mobile and desktop
+
+Contributing Pull requests are welcome! Feel free to submit issues or improvements.
+
+License This project is open-source and available under the MIT License.
+
+📩 Contact 📧 Email: roshniyadav291003@gmail.com 🐙 GitHub:roshniyadav291003-arch
+
+⭐ If you like this project, give it a star! ⭐
+
+🔥 Enjoy coding! Let me know if you need any modifications. 🚀
